@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Impact — InAmigos Foundation</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a href="#" class="nav-logo">In<span>Amigos</span> Foundation</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://rzp.io/l/kWQ87HP" target="_blank" class="nav-cta">Donate Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <span class="hero-tag">🌿 Section 8 Non-Profit · Est. 2020 · Chhattisgarh</span>
+    <h1>Making Lives Better, <em>One Step</em> at a Time</h1>
+    <p>InAmigos Foundation works across India — educating children, empowering women, protecting animals, and conserving the environment.</p>
+
+    <div class="hero-btns">
+      <a href="https://rzp.io/l/kWQ87HP" class="btn-primary">💚 Donate Today</a>
+      <a href="#projects" class="btn-outline">Explore Our Work</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat-item">
+    <span class="stat-num">200+</span>
+    <span class="stat-label">Dedicated Volunteers</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">28</span>
+    <span class="stat-label">States Reached</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">6</span>
+    <span class="stat-label">Active Projects</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">50K+</span>
+    <span class="stat-label">Beneficiaries Served</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="reveal">
+      <span class="section-tag">Who We Are</span>
+      <h2 class="section-title">A Foundation Built on <em>Compassion</em></h2>
+      <p class="section-lead">
+        Founded on <strong>September 23, 2020</strong> by <strong>Mr. Govind Shukla</strong>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<div class="projects-section" id="projects">
+  <div class="projects-inner">
+    <div class="projects-header reveal">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-title">Our Six Key <em>Initiatives</em></h2>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card card-green reveal">📚 BachpanShala</div>
+      <div class="project-card card-plum reveal">🚀 Udaan</div>
+      <div class="project-card card-earth reveal">🐾 Jeev</div>
+      <div class="project-card card-amber reveal">🍱 Sewa</div>
+      <div class="project-card card-teal reveal">🌱 Prakriti</div>
+      <div class="project-card card-rose reveal">🛠️ Vikas</div>
+    </div>
+  </div>
+</div>
+
+<!-- EVENTS -->
+<section id="events">
+  <h2 class="section-title">Moments That Matter</h2>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <input type="text" placeholder="Name">
+  <input type="email" placeholder="Email">
+  <textarea placeholder="Message"></textarea>
+  <button class="form-submit">Send</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2024 InAmigos Foundation</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+    }
+  });
+});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
